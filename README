@@ -1,0 +1,36 @@
+Nume: Nastase Vlad
+Grupa: 313CC
+Timp lucru: 16 ore
+
+1) Task-1: afisarea arborelui
+    Pentru task 1 am realizat initializarea MinHeap-ului si citirea elementelor
+    din fisier in vectorul de elemente al heap-ului alaturi de initializarea
+    legaturilor fiecarui element (left,right -> NULL)
+
+    Apoi am sortat crescator heap-ul si am facut suma primelor 2 elemente din
+    heap punand-o in heap dupa ce am sters acele 2 elemente si le-am pus ca fiu
+    stang respectiv ca fiu drept (in aceasta ordine) al sumei lor. Am executat
+    acest proces de n-1 ori (n - nr de sateliti initiali).
+
+    Elementul care a ramas este radacina arborelui binar format.
+
+    Pentru afisarea acestui arbore, am folosit metoda BFS (pe niveluri) retinand
+    elementele intr-o coada alaturi de un index pentru randuri pentru "\n".
+
+2) Task-2: decodificare
+    Pentru task 2 am citit codificarile date si le-am pus intr-o matrice de
+    caractere. Am parcurs fiecare linie (am observat ca finalul liniei
+    codificate este o frunza mereu) si am folosit backtracking in arbore in functie
+    de fiecare caracter din linia codificata (0-stanga;1-dreapta) pana am ajuns
+    la un nod frunza si-l afisez, apoi reiau cautarea de la radacina pentru
+    urmatoarea codificare.
+
+3) Task-3: codificare
+    Pentru task 3 am citit cate un nume de satelit si apoi l-am cautat cu backtracking in arbore retinand pe unde o iau (stanga - 0; dreapta - 1) astfel obtinand codificarea pentru fiecare satelit dat.
+
+4) Task-4: cel mai apropiat sateliti comun
+    Pentru task 4 am retinut satelitii dati intr-o matrice de caractere si pentru a afla cel mai apropiat nod comun din arbore am folosit backtracking si de fiecare data cand gasea un nume ce ii continea pe toti satelitii dati, il punea intr-un buffer. Ultima copiere in buffer e cel mai apropiat nod comun de toti satelitii dati.
+
+La final am eliberat toata memoria alocata pentru realizarea arborelui.
+
+Punctaj obtinut pe PC-ul propriu: 95/115 (fara README)
